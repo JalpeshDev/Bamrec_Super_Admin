@@ -60,8 +60,8 @@
     "yup": "^0.32.11"
   },
   "scripts": {
-    "start": "react-scripts --openssl-legacy-provider start",
-    "build": "react-scripts --max_old_space_size=4096 build && cp build/index.html build/200.html",
+    "start": "node init && react-scripts --openssl-legacy-provider start",
+    "build": "node init && react-scripts --max_old_space_size=4096 build && cp build/index.html build/200.html",
     "deploy": "surge --project ./build --domain bamrecsuperadmin.surge.sh/",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
